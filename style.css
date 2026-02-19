@@ -1,0 +1,260 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+
+/* .hero{
+  height: 100vh;
+  width: 100%;
+  background: url("https://supercell.com/images/ae58a39e76410b4ae9c2bea65d4a584d/1681/hero_bg_clashofclans_.fae7c799.webp")
+    no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+.main-logo{
+  width: 300px; 
+  filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.5));
+}
+
+
+.navbar{
+  position: fixed;
+  top: 0;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background: rgba(0, 0, 0, 0.8); 
+  color: white;
+  height: 70px;
+  z-index: 1000;
+}
+.logo img{
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+.nav-icons{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.store-btn{
+  background-color: #5879f3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.icon{
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.container-1{
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  height: 650px;
+  
+  
+}
+.clan{
+  width: 500px;
+  justify-content: center;
+
+}
+.clan h5{
+  font-size: 34px;
+  margin-bottom: 21px;
+
+}
+
+.clan p{
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+.images-3{
+  width: 50px;
+  display: flex;
+  
+
+}
+.container-2{
+  width: 100%;
+  text-align: center;
+  
+}
+.news{
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+.cards{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.news-card img{
+  
+  height: 320px;
+  width: 500px;
+}
+.f-clr{
+  color: hotpink;
+  font-size: 12px;
+  margin-top: 15px;
+}
+.news-card h3{
+  font-size: 20px;
+  margin-top: 10px;
+}
+.news-button{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  width: 100%;
+  height: 30%;
+}
+.news-bttn{
+  background-color: #5879f3;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 12px;
+}
+.container-3{
+  /* height: 100%; */
+  margin-top: 50px;
+}
+/* .container-4{
+  width: 100%;
+  display: flex;
+  margin-top: 100px; */
+  
+/* }
+.video-card1{
+  display: flex; */
+  /* height: 320px;
+  width: 500px;
+}
+.video-card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+ .container-4{
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+ }
+
+ .card-1 img{
+  height: 300px;
+  width:620px;
+  padding-right: 100px;
+ 
+  
+ }
+ .card-2 img{
+  height: 300px;
+  width: 580px;
+  
+
+ }
+
+  .container-5{
+    margin-top: 120px;
+  }
+.robot{
+  background-color: #2671d9;
+  height: 150px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 30px;
+  
+}
+ .robot h3{
+  padding-right: 350px;
+  font-family: monospace;
+
+ }
+ .robot img{
+  height: 240px;
+  padding-bottom: 20px;
+  margin-bottom: 50px;
+
+ }
+.container-6{
+  background-color: black;
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  gap: 600px;
+}
+.foll p{
+  color: white;
+
+
+}
+.paras{
+  color: white;
+
+}
+.container-7{
+  background-color: black;
+  height: 300px;
+  width: 100%;
+  justify-content: center;
+}
+.row{
+  color: white;
+}
+.lastlogo{
+  height: 20px;
+  margin-left: 1100px;
+}
